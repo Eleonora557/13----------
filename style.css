@@ -1,14 +1,6 @@
 @font-face {
-    font-family: 'Climate Crisis';
-    src: url('ClimateCrisis-Regular.eot');
-    src: local('Climate Crisis Regular'), local('ClimateCrisis-Regular'),
-        url('ClimateCrisis-Regular.eot?#iefix') format('embedded-opentype'),
-        url('ClimateCrisis-Regular.woff2') format('woff2'),
-        url('ClimateCrisis-Regular.woff') format('woff'),
-        url('ClimateCrisis-Regular.ttf') format('truetype');
-    font-weight: normal;
-    font-style: normal;
-    font-display: swap;
+    font-family: "Climate Crisis";
+    src: url(ClimateCrisis-Regular.ttf);
 }
 
 @font-face {
@@ -19,7 +11,86 @@
     font-family: "com-bold";
     src: url(Comfortaa-Bold.ttf);
 }
-@font-face {
-    font-family: "com-semibold";
-    src: url(Comfort);
+
+
+*{
+    font-family: "com-reg" ;
+    color: white;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+h2{
+    font-family: "Climate Crisis";
+}
+body{
+    
+    background-color: #C9D3E5;
+    margin: 0;
+    padding: 0;
+    
+}
+header{
+    display: flex;
+    flex-direction: column;
+}
+.logo{
+    width: 245px;
+    height: 115px;
+}
+.head-1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 120px 40px 120px;
+}
+.head-1-text{
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    align-items: right;
+    justify-content: right;
+}
+.head-2{
+    background-color: #D6DBE3;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px 120px 40px 120px;
+}
+.head-2-catalog{
+    border: #8a9fc4 1px solid;
+    padding: 10px 30px;
+}
+.head-2-catalog p{
+    color: #8a9fc4;
+}
+.head-2-contacts p{
+    text-align: right;
+}
+.hero{
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    padding: 20px 0px;
+}
+.hero-img-1{
+    width: 1200px;
+    height: 600px;
+    z-index: 0;
+    position: relative;
+}
+.hero-img-2{
+    width: 500px;
+    height: 600px;
+}
+.hero-text{
+    color: #F5ECDD;
+    position: absolute;
+    z-index: 1;
+}
+.hero-text h2{
+   font-family: "Climate Crisis";
 }
