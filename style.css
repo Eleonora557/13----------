@@ -1,15 +1,15 @@
 @font-face {
     font-family: "Climate Crisis";
-    src: url(ClimateCrisis-Regular.ttf);
+    src: url(font/ClimateCrisis1990-Regular.ttf);
 }
 
 @font-face {
     font-family: "com-reg";
-    src: url(Comfortaa-Regular.ttf);
+    src: url(font/Comfortaa-Regular.ttf);
 }
 @font-face {
     font-family: "com-bold";
-    src: url(Comfortaa-Bold.ttf);
+    src: url(font/Comfortaa-Bold.ttf);
 }
 
 
@@ -34,6 +34,9 @@ body{
 header{
     display: flex;
     flex-direction: column;
+}
+header p{
+    font-size: 30px;
 }
 .logo{
     width: 245px;
@@ -71,26 +74,314 @@ header{
     text-align: right;
 }
 .hero{
-    display: flex;
-    flex-direction: row;
-    gap: 20px;
-    padding: 20px 0px;
-}
-.hero-img-1{
-    width: 1200px;
-    height: 600px;
-    z-index: 0;
+    height: 700px; 
+    padding: 20px 120px; 
+    background-image: url("image/Group 265.png");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
     position: relative;
+    display: flex;
+    align-items: center; 
 }
-.hero-img-2{
-    width: 500px;
-    height: 600px;
-}
+
 .hero-text{
-    color: #F5ECDD;
-    position: absolute;
-    z-index: 1;
+   
+    max-width: 1000px;
 }
 .hero-text h2{
    font-family: "Climate Crisis";
+    font-size: 70px;
+    margin: 0 0 60px 0;
+    line-height: 1.1;
+     color: #F5ECDD;
+}
+.hero-text p {
+    font-size: 32px;
+    margin: 0;
+    color: #F5ECDD;
+    line-height: 1.4;
+    width: 500px;
+}
+.banner{
+    height: 150px; 
+    padding: 0px 120px; 
+    background-image: url("image/A4\ -\ 38\ 1.png");
+    background-repeat: no-repeat;
+    background-size: cover; 
+    background-position: center; 
+    position: relative;
+    display: flex;
+    align-items: center; 
+}
+.about{
+    display: flex;
+    flex-direction: row;
+    padding: 5px 120px;
+    align-items: center;
+    gap: 100px;
+    justify-content: center;
+}
+.about p{
+    max-width: 800px;
+    font-size: 35px;
+}
+.about img{
+    height: 800px;
+   object-fit: contain;
+   width: auto;
+   opacity: 0.8;
+}
+.advantages{
+    background-color: white;
+    padding: 80px 0px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+.advantages img{
+    max-width: 200px ;
+}
+.sq-2{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+}
+.sq-1{
+    max-width: 800px;
+    border: #97A980 solid 3px;
+    border-radius: 30px;
+    padding: 30px 150px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 60px;
+    justify-content: space-between;
+    align-items: center;
+}
+.sq-1 p{
+    color: #97A980;
+    font-size: 30px;
+    text-align: center;
+    
+}
+.sq-2:first-child .sq-1{
+    border-left: none;
+     border-radius: 0 30px 30px 0;
+}
+.sq-2:last-child .sq-1{
+    border-right: none;
+    border-radius: 30px 0 0 30px;
+    flex-direction: row-reverse;
+}
+.all-services{
+    padding: 20px 120px; 
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+}
+.all-services h2{
+    color: #F5ECDD;
+    font-family: "Climate Crisis";
+    font-size: 100px;
+    align-self: flex-start;
+    justify-content: flex-start;
+}
+.services{
+    display: flex;
+    flex-direction: column;
+    gap: 150px;
+}
+.service{
+    display: flex;
+    flex-direction: row;
+    gap: 150px;
+    align-items: center;
+}
+.ser-text{
+    max-width: 900px;
+    display: flex;
+    flex-direction: column;
+   gap: 60px;
+}
+.ser-text h4{
+    font-size: 90px;
+    font-family: "com-reg";
+    padding: 0;
+    margin: 0;
+}
+.ser-text p{
+    padding: 0;
+    margin: 0;
+    font-size: 40px;
+    font-family: "com-reg";
+}
+.zaiav{
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 100px 0px;
+    
+}
+.zaiav h2{
+    padding: 0;
+    margin: 0;
+    color: #C9D3E5;
+    font-size: 120px;
+    font-family: "com-bold";
+}
+.zaiav p{
+    color: #A3A6AD;
+    font-size: 40px;
+    text-align: center;
+    margin-bottom: 150px;
+}
+input{
+    border: #6A6464 2px solid;
+    background-color: #F3F3F3;
+    padding: 10px 40px;
+    align-items: center;
+    text-align: center;
+    width: 500px;
+    height: 80px;
+    border-radius: 20px;
+    max-width: 500px; 
+    width: 100%
+}
+input::placeholder{
+    color: #B4B1B1;
+    font-family: "com-reg";
+    font-size: 20px;
+}
+.but-zap{
+    width: 600px;
+    height: 100px;
+    background-color: #C9D3E5;
+    border-radius: 20px;
+    color: #ffffff;
+    font-family: "com-bold";
+    font-size: 30px;
+    border: none;
+}
+.but-zap:hover{
+    background-color: #bac8e0;
+}
+.inputs{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 60px;
+}
+.footer-1-text{
+    font-size: 30px;
+    text-align: right;
+    line-height: 0.5;
+    
+}
+.footer-1-text2{
+    font-size: 30px;
+    text-align: right;
+    line-height: 0.5;
+    display: flex;
+    flex-direction: row;
+    gap: 20px;
+    word-wrap: break-word;
+}
+
+.text-f-1{
+    font-size: 30px;
+    line-height: 0.5;
+}
+.icons{
+    display: flex;
+    flex-direction:row;
+    gap: 50px;
+
+}
+
+.footer-left{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 50px;
+}
+.all_products{
+   display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 80px;
+    padding: 30px 80px;
+    max-width: 1400px;
+    margin: 40px auto;
+    
+}
+.rec_product{
+    display: flex;
+    flex-direction: column;
+    gap: 15px; 
+    align-items: center;
+    padding: 20px;
+}
+.image_rec{
+    height: 300px;   
+    width:100%; 
+    align-items: center;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    overflow: hidden;
+}
+.image_rec img{
+    height: 100%;          
+    width: 100%;
+    object-fit: contain; 
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.circles{
+    align-items: center;
+    z-index: 2;
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    gap: 5px;
+    margin: 0;
+    padding: 0;
+    top: 92%;
+    left: 45%;
+}
+.circle{
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #D9D9D9;
+}
+.price_rec{
+    display: flex;
+    flex-direction: row;
+    width: 250px;
+    justify-content: space-around;
+    align-items: center;
+}
+.price_rec p{
+    font-family: "com-reg";
+    font-size: 30px;
+    color: #000000;
+}
+.price_rec h5{
+    font-family: "com-reg";
+    font-size: 25px;
+    color: #667090;
+}
+.cart_rec p{
+    font-size: 30px;
+    margin: 0;
+    padding: 0;
 }

@@ -1,0 +1,1 @@
+Copyright 2020 The Climate Crisis Project Authors (https://github.com/dancoull/ClimateCrisis)
