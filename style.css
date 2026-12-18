@@ -385,3 +385,53 @@ input::placeholder{
     margin: 0;
     padding: 0;
 }
+
+.entrance{
+    margin-top: 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.entrance h4{
+    font-size: 50px;
+    
+}
+.entrance_inside{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    justify-content: center;
+    align-self: center;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 210px;
+}
+.entrance_inside input{
+    background-color: transparent;
+    border: white solid 3px;
+    font-size: 20px;
+}
+.entrance_inside input::placeholder{
+    color: white;
+    font-family: "com-reg";
+}
+.entrance_inside p{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    color: #7C8697;
+    font-size: 25px;
+}
+.but-aut{
+    width: 600px;
+    height: 100px;
+    background-color: #FFFFFF;
+    border-radius: 20px;
+    color: #99A3B4;
+    font-family: "com-reg";
+    font-size: 30px;
+    border: none;
+}
+.but-aut:hover{
+    background-color: rgb(216, 226, 237);
+}
