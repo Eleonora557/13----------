@@ -2,7 +2,6 @@
     font-family: "Climate Crisis";
     src: url(font/ClimateCrisis1990-Regular.ttf);
 }
-
 @font-face {
     font-family: "com-reg";
     src: url(font/Comfortaa-Regular.ttf);
@@ -12,253 +11,312 @@
     src: url(font/Comfortaa-Bold.ttf);
 }
 
-
-*{
-    font-family: "com-reg" ;
+* {
+    font-family: "com-reg";
     color: white;
+    box-sizing: border-box;
 }
-a{
+a,p{
+    margin: 0;
+    padding: 0;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
     text-decoration: none;
     color: white;
 }
-h2{
+
+h2 {
     font-family: "Climate Crisis";
 }
-body{
-    
+
+body {
+    overflow-x: hidden;
     background-color: #C9D3E5;
     margin: 0;
     padding: 0;
-    
 }
-header{
+
+header {
     display: flex;
     flex-direction: column;
 }
-header p{
+
+header p {
     font-size: 30px;
 }
-.logo{
+
+.logo {
     width: 245px;
     height: 115px;
+    object-fit: contain;
 }
-.head-1{
+
+.head-1 {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 40px 120px 40px 120px;
+    padding: 40px 120px;
+    gap: 20px;
 }
-.head-1-text{
+
+.head-1-text {
     display: flex;
     flex-direction: row;
     gap: 10px;
-    align-items: right;
-    justify-content: right;
+    align-items: center;
+    justify-content: flex-end;
+    flex-wrap: wrap;
 }
-.head-2{
-    background-color: #D6DBE3;
 
+.head-2 {
+    background-color: #D6DBE3;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 40px 120px 40px 120px;
+    padding: 40px 120px;
+    gap: 20px;
 }
-.head-2-catalog{
+
+.head-2-catalog {
     border: #8a9fc4 1px solid;
     padding: 10px 30px;
 }
-.head-2-catalog p{
+
+.head-2-catalog p {
     color: #8a9fc4;
 }
-.head-2-contacts p{
+
+.head-2-contacts p {
     text-align: right;
 }
-.hero{
-    height: 700px; 
-    padding: 20px 120px; 
+
+.hero {
+    min-height: 700px;
+    padding: 20px 120px;
     background-image: url("image/Group 265.png");
     background-repeat: no-repeat;
-    background-size: cover; 
-    background-position: center; 
+    background-size: cover;
+    background-position: center;
     position: relative;
     display: flex;
-    align-items: center; 
+    align-items: center;
 }
 
-.hero-text{
-   
+.hero-text {
     max-width: 1000px;
 }
-.hero-text h2{
-   font-family: "Climate Crisis";
+
+.hero-text h2 {
+    font-family: "Climate Crisis";
     font-size: 70px;
     margin: 0 0 60px 0;
     line-height: 1.1;
-     color: #F5ECDD;
+    color: #F5ECDD;
 }
+
 .hero-text p {
     font-size: 32px;
     margin: 0;
     color: #F5ECDD;
     line-height: 1.4;
-    width: 500px;
+    max-width: 500px;
+    width: 100%;
 }
-.banner{
-    height: 150px; 
-    padding: 0px 120px; 
-    background-image: url("image/A4\ -\ 38\ 1.png");
+
+.banner {
+    height: 150px;
+    padding: 0 120px;
+    background-image: url("image/A4 - 38 1.png");
     background-repeat: no-repeat;
-    background-size: cover; 
-    background-position: center; 
+    background-size: cover;
+    background-position: center;
     position: relative;
     display: flex;
-    align-items: center; 
+    align-items: center;
 }
-.about{
+
+.about {
     display: flex;
     flex-direction: row;
-    padding: 5px 120px;
+    padding: 40px 120px;
     align-items: center;
     gap: 100px;
     justify-content: center;
 }
-.about p{
-    max-width: 800px;
+
+.about p {
+    max-width: 100%;
     font-size: 35px;
+    word-wrap: break-word;
+    line-height: 1.4;
 }
-.about img{
+
+.about img {
     height: 800px;
-   object-fit: contain;
-   width: auto;
-   opacity: 0.8;
+    object-fit: contain;
+    width: auto;
+    opacity: 0.8;
 }
-.advantages{
+
+.advantages {
     background-color: white;
-    padding: 80px 0px;
+    padding: 80px 120px;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
+    gap: 230px;
 }
-.advantages img{
-    max-width: 200px ;
+
+.advantages img {
+    max-width: 200px;
 }
-.sq-2{
+
+.sq-2 {
     display: flex;
     flex-direction: column;
     gap: 40px;
+    flex: 1;
 }
-.sq-1{
-    max-width: 800px;
+
+.sq-1 {
+    max-width: 100%;
     border: #97A980 solid 3px;
     border-radius: 30px;
-    padding: 30px 150px;
+    padding: 30px 60px;
     display: flex;
     flex-direction: row;
     align-items: center;
     gap: 60px;
-    justify-content: space-between;
-    align-items: center;
+    justify-content: center;
 }
-.sq-1 p{
+
+.sq-1 p {
     color: #97A980;
     font-size: 30px;
     text-align: center;
-    
+    margin: 0;
+    align-self: center;
 }
-.sq-2:first-child .sq-1{
+
+.sq-2:first-child .sq-1 {
     border-left: none;
-     border-radius: 0 30px 30px 0;
+    border-radius: 0 30px 30px 0;
 }
-.sq-2:last-child .sq-1{
+
+.sq-2:last-child .sq-1 {
     border-right: none;
     border-radius: 30px 0 0 30px;
     flex-direction: row-reverse;
 }
-.all-services{
-    padding: 20px 120px; 
+
+.all-services {
+    padding: 20px 120px;
     display: flex;
     flex-direction: column;
     gap: 50px;
     align-items: center;
+    margin-bottom: 100px;
 }
-.all-services h2{
+
+.all-services h2 {
     color: #F5ECDD;
     font-family: "Climate Crisis";
     font-size: 100px;
     align-self: flex-start;
-    justify-content: flex-start;
 }
-.services{
+
+.services {
     display: flex;
     flex-direction: column;
     gap: 150px;
 }
-.service{
+
+.service {
     display: flex;
     flex-direction: row;
     gap: 150px;
     align-items: center;
 }
-.ser-text{
+
+.service img {
+    max-width: 500px;
+    flex-shrink: 0;
+}
+
+.ser-text {
     max-width: 900px;
     display: flex;
     flex-direction: column;
-   gap: 60px;
+    gap: 60px;
 }
-.ser-text h4{
+
+.ser-text h4 {
     font-size: 90px;
     font-family: "com-reg";
     padding: 0;
     margin: 0;
+    line-height: 1.1;
 }
-.ser-text p{
+
+.ser-text p {
     padding: 0;
     margin: 0;
     font-size: 40px;
     font-family: "com-reg";
+    line-height: 1.3;
 }
-.zaiav{
+
+.zaiav {
     background-color: white;
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
-    padding: 100px 0px;
-    
+    padding: 100px 20px;
 }
-.zaiav h2{
+
+.zaiav h2 {
     padding: 0;
     margin: 0;
     color: #C9D3E5;
     font-size: 120px;
     font-family: "com-bold";
+    text-align: center;
 }
-.zaiav p{
+
+.zaiav  p {
     color: #A3A6AD;
     font-size: 40px;
     text-align: center;
     margin-bottom: 150px;
 }
-input{
+
+input {
     border: #6A6464 2px solid;
     background-color: #F3F3F3;
-    padding: 10px 40px;
-    align-items: center;
+    padding: 10px 20px;
     text-align: center;
-    width: 500px;
     height: 80px;
+    width: 100%;
+    max-width: 100%;
     border-radius: 20px;
-    max-width: 500px; 
-    width: 100%
 }
-input::placeholder{
+
+input::placeholder {
     color: #B4B1B1;
     font-family: "com-reg";
     font-size: 20px;
 }
-.but-zap{
-    width: 600px;
+
+.but-zap {
+    max-width: 600px;
+    width: 100%;
     height: 100px;
     background-color: #C9D3E5;
     border-radius: 20px;
@@ -266,85 +324,105 @@ input::placeholder{
     font-family: "com-bold";
     font-size: 30px;
     border: none;
+    cursor: pointer;
 }
-.but-zap:hover{
+
+.but-zap:hover {
     background-color: #bac8e0;
 }
-.inputs{
+
+.inputs {
     display: flex;
     flex-direction: column;
     justify-content: center;
     gap: 30px;
     margin-bottom: 60px;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
 }
-.footer-1-text{
+.sogl{
+    font-size: 20px;
+    margin-top: 30px;
+}
+.footer-1-text {
     font-size: 30px;
     text-align: right;
-    line-height: 0.5;
-    
+    line-height: 1.4;
 }
-.footer-1-text2{
+
+.footer-1-text p {
+    margin: 0 0 10px 0;
+}
+
+.footer-1-text2 {
     font-size: 30px;
     text-align: right;
-    line-height: 0.5;
     display: flex;
     flex-direction: row;
+    flex-wrap: wrap;
     gap: 20px;
     word-wrap: break-word;
+    justify-content: flex-end;
 }
 
-.text-f-1{
+.text-f-1 {
     font-size: 30px;
-    line-height: 0.5;
+    line-height: 1.4;
 }
-.icons{
+
+.text-f-1 p {
+    margin: 0 0 10px 0;
+}
+
+.icons {
     display: flex;
-    flex-direction:row;
+    flex-direction: row;
     gap: 50px;
-
 }
 
-.footer-left{
+.footer-left {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
     align-items: flex-end;
     gap: 50px;
 }
-.all_products{
-   display: grid;
+
+.all_products {
+    display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 80px;
     padding: 30px 80px;
     max-width: 1400px;
     margin: 40px auto;
-    
 }
-.rec_product{
+
+.rec_product {
     display: flex;
     flex-direction: column;
-    gap: 15px; 
+    gap: 15px;
     align-items: center;
     padding: 20px;
 }
-.image_rec{
-    height: 300px;   
-    width:100%; 
+
+.image_rec {
+    height: 300px;
+    width: 100%;
     align-items: center;
     position: relative;
     display: flex;
     justify-content: center;
     overflow: hidden;
 }
-.image_rec img{
-    height: 100%;          
+
+.image_rec img {
+    height: 100%;
     width: 100%;
-    object-fit: contain; 
-    align-items: center;
-    display: flex;
-    justify-content: center;
+    object-fit: contain;
 }
-.circles{
+
+.circles {
     align-items: center;
     z-index: 2;
     position: absolute;
@@ -355,48 +433,57 @@ input::placeholder{
     margin: 0;
     padding: 0;
     top: 92%;
-    left: 45%;
+    left: 50%;
+    transform: translateX(-50%);
 }
-.circle{
+
+.circle {
     width: 8px;
     height: 8px;
     border-radius: 50%;
     background: #D9D9D9;
 }
-.price_rec{
+
+.price_rec {
     display: flex;
     flex-direction: row;
     width: 250px;
     justify-content: space-around;
     align-items: center;
 }
-.price_rec p{
+
+.price_rec p {
     font-family: "com-reg";
     font-size: 30px;
     color: #000000;
 }
-.price_rec h5{
+
+.price_rec h5 {
     font-family: "com-reg";
     font-size: 25px;
     color: #667090;
 }
-.cart_rec p{
+
+.cart_rec p {
     font-size: 30px;
     margin: 0;
     padding: 0;
 }
 
-.entrance{
+.entrance {
     margin-top: 50px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    padding: 0 20px;
 }
-.entrance h4{
+
+.entrance h4 {
     font-size: 50px;
-    
+    margin: 0;
 }
-.entrance_inside{
+
+.entrance_inside {
     display: flex;
     flex-direction: column;
     gap: 50px;
@@ -405,25 +492,34 @@ input::placeholder{
     text-align: center;
     margin-top: 40px;
     margin-bottom: 210px;
+    width: 100%;
+    max-width: 600px;
+    align-items: center;
 }
-.entrance_inside input{
+
+.entrance_inside input {
     background-color: transparent;
     border: white solid 3px;
     font-size: 20px;
 }
-.entrance_inside input::placeholder{
+
+.entrance_inside input::placeholder {
     color: white;
     font-family: "com-reg";
 }
-.entrance_inside p{
+
+.entrance_inside p {
     display: flex;
     flex-direction: column;
     gap: 30px;
     color: #7C8697;
     font-size: 25px;
+    margin: 0;
 }
-.but-aut{
-    width: 600px;
+
+.but-aut {
+    width: 100%;
+    max-width: 600px;
     height: 100px;
     background-color: #FFFFFF;
     border-radius: 20px;
@@ -431,7 +527,542 @@ input::placeholder{
     font-family: "com-reg";
     font-size: 30px;
     border: none;
+    cursor: pointer;
 }
-.but-aut:hover{
-    background-color: rgb(216, 226, 237);
+
+.but-aut:hover {
+    background-color: rgb(206, 248, 246);
+}
+
+@media(max-width:1279px){
+    .head-1,
+    .head-2 {
+        padding: 30px 60px;
+        flex-wrap: wrap;
+    }
+
+    header p,
+    .head-1-text a p {
+        font-size: 16px;
+    }
+
+    .logo {
+        width: 160px;
+        height: auto;
+    }
+   .hero {
+        min-height: 550px;
+        padding: 20px 60px;
+    }
+
+    .hero-text h2 {
+        font-size: 48px;
+        margin-bottom: 40px;
+        max-width: 600px;
+    }
+
+    .hero-text p {
+        font-size: 22px;
+        max-width: 420px;
+    }
+    .banner {
+        height: 65px;
+        padding: 0 60px;
+    }
+   .about {
+        padding: 60px;
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    .about p {
+        font-size: 20px;
+    }
+
+    .about img {
+        height: 350px;
+    }
+    .advantages {
+        padding: 60px;
+        gap: 30px;
+    }
+
+    .sq-1 {
+        padding: 25px 30px;
+        gap: 30px;
+    }
+
+    .sq-1 img {
+        width: 90px;
+    }
+
+    .sq-1 p {
+        font-size: 20px;
+    }
+
+     .all-services {
+        padding: 40px 60px;
+        margin-bottom: 60px;
+    }
+
+    .all-services h2 {
+        font-size: 50px;
+    }
+
+    .services {
+        gap: 80px;
+    }
+
+    .service {
+        gap: 40px;
+    }
+
+    .service img {
+        max-width: 320px;
+    }
+
+    .ser-text {
+        gap: 30px;
+    }
+
+    .ser-text h4 {
+        font-size: 40px;
+    }
+
+    .ser-text p {
+        font-size: 20px;
+    }
+    .zaiav{
+        padding: 100px 60px;
+    }
+    .zaiav h2 {
+        font-size: 50px;
+    }
+
+    .zaiav  p {
+        font-size: 20px;
+        margin-bottom: 100px;
+    }
+    .but-zap {
+        height: 80px;
+        font-size: 24px;
+    }
+    .footer-1-text {
+        font-size: 16px;
+    }
+
+    .footer-1-text2 {
+        font-size: 16px;
+        gap: 15px;
+    }
+
+    .text-f-1 {
+        font-size: 16px;
+    }
+
+    .icons {
+        gap: 40px;
+    }
+
+    .footer-left {
+        gap: 40px;
+    }
+    .all_products {
+        gap: 50px;
+        padding: 30px 50px;
+    }
+    .entrance_inside {
+        margin-bottom: 120px;
+    }
+    .entrance {
+        padding: 0 70px;
+    }
+    .entrance h4 {
+       margin-top: 80px;
+       margin-bottom: 60px;
+    }
+    .entrance_inside {
+        gap: 40px;
+        max-width: 500px;
+    }
+    .but-aut {
+        max-width: 400px;
+        height: 80px;
+        font-size: 20px;
+    }
+}
+
+@media(max-width:768px){
+    .head-1,
+    .head-2 {
+        padding: 30px 30px;
+        flex-direction: column;
+        align-items: center;
+        gap: 25px;
+    }
+
+    .head-1-text{
+        justify-content: center;
+        gap: 8px;
+    }
+
+    header p,
+    .head-1-text a p {
+        font-size: 15px;
+    }
+
+    .logo {
+        width: 140px;
+    }
+
+    .head-2-contacts p {
+        text-align: center;
+    }
+
+    .hero {
+        min-height: 450px;
+        padding: 20px 30px;
+    }
+
+    .hero-text h2 {
+        font-size: 36px;
+        margin-bottom: 25px;
+    }
+
+    .hero-text p {
+        font-size: 18px;
+        max-width: 100%;
+    }
+
+    .banner {
+        height: 40px;
+        padding: 0 30px;
+    }
+   .about {
+        padding: 40px;
+        flex-direction: column;
+        gap: 0px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+    .about img {
+        height: 300px;
+        width: 100%;
+    }
+    .advantages {
+        flex-direction: column;
+        padding: 40px 70px;
+        gap: 25px;
+    }
+
+    .sq-2 {
+        width: 100%;
+        gap: 20px;
+    }
+
+    .sq-1 {
+        padding: 20px;
+        gap: 20px;
+    }
+
+    .sq-1 img {
+        width: 70px;
+    }
+
+    .sq-1 p {
+        font-size: 17px;
+    }
+    .all-services {
+        padding: 30px 30px;
+        margin-bottom: 60px;
+    }
+
+    .all-services h2 {
+        font-size: 40px;
+        align-self: center;
+        align-items: center;
+    }
+
+    .services {
+        gap: 50px;
+    }
+
+    .service {
+        gap: 40px;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .service img {
+        max-width: 300px;
+        align-items: center;
+    }
+
+    .ser-text {
+        gap: 20px;
+    }
+
+    .ser-text h4 {
+        font-size: 30px;
+    }
+
+    .ser-text p {
+        font-size: 14px;
+    }
+    .zaiav{
+        padding: 80px 30px;
+    }
+    .zaiav h2 {
+        font-size: 30px;
+    }
+
+    .zaiav  p {
+        font-size: 14px;
+        margin-bottom: 60px;
+    }
+    .but-zap {
+        height: 50px;
+        font-size: 14px;
+    }
+    input {
+        height: 60px;
+        font-size: 16px;
+    }
+
+    input::placeholder {
+        font-size: 16px;
+    }
+    .sogl{
+        margin-top: 25px;
+        font-size: 15px;
+    }
+
+     .footer-1-text,
+    .footer-1-text2,
+    .text-f-1 {
+        font-size: 16px;
+        text-align: center;
+    }
+  
+    .footer-1-text2 {
+        justify-content: center;
+    }
+
+    .footer-left {
+        align-items: center;
+        gap: 30px;
+    }
+    .icons img{
+        width: 30px;
+    }
+   .all_products {
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        gap: 30px;
+        padding: 20px 30px;
+    }
+
+    .price_rec {
+        width: 100%;
+    }
+
+    .price_rec p {
+        font-size: 24px;
+    }
+
+    .price_rec h5 {
+        font-size: 20px;
+    }
+
+    .cart_rec p {
+        font-size: 24px;
+    }
+    .entrance h4 {
+        font-size: 36px;
+    }
+
+    .entrance_inside {
+        gap: 30px;
+        margin-bottom: 80px;
+    }
+
+    .entrance_inside p {
+        font-size: 20px;
+    }
+
+    .but-aut {
+        height: 70px;
+        font-size: 22px;
+    }
+}
+
+@media(max-width:480px){
+    header a,p{
+        font-size: 14px;
+    }
+    .logo{
+        width: 100px;
+    }
+    .head-2{
+        gap: 50px;
+    }
+    .hero{
+        height: 300px;
+    }
+    .hero {
+        min-height: 290px;
+        padding: 20px;
+    }
+
+    .hero-text h2 {
+        font-size: 24px;
+        margin-bottom: 20px;
+        max-width: 200px;
+    }
+
+    .hero-text p {
+        font-size: 14px;
+    }
+    .banner{
+        height: 35px;
+    }
+    .about {
+        padding: 40px 25px;
+    }
+
+    .about p {
+        font-size: 14px;
+    }
+
+    .about img {
+        height: 220px;
+    }
+    .advantages {
+        padding: 40px 45px;
+    }
+
+    .sq-1 {
+        padding: 15px;
+        gap: 5px;
+    }
+
+    .sq-1 img {
+        width: 55px;
+    }
+
+    .sq-1 p {
+        font-size: 15px;
+    }
+    .all-services {
+        padding: 20px 25px;
+    }
+
+    .all-services h2 {
+        font-size: 34px;
+    }
+
+    .services {
+        gap: 40px;
+    }
+
+    .service img {
+        max-width: 220px;
+    }
+
+    .ser-text h4 {
+        font-size: 26px;
+    }
+
+    .ser-text p {
+        font-size: 15px;
+    }
+    .zaiav {
+        padding: 40px 15px;
+        gap: 20px;
+    }
+
+    .zaiav h2 {
+        font-size: 30px;
+    }
+
+    .zaiav p {
+        font-size: 16px;
+        margin-bottom: 30px;
+    }
+
+    input {
+        height: 55px;
+        border-radius: 14px;
+        max-width: 280px;
+    }
+    .inputs{
+        margin-bottom: 20px;
+    }
+
+    .but-zap {
+        height: 60px;
+        font-size: 17px;
+        border-radius: 14px;
+        margin-top: 0px;
+    }
+    .sogl{
+        font-size: 8px;
+    }
+    .footer-1-text,
+    .footer-1-text2,
+    .text-f-1 {
+        font-size: 13px;
+    }
+
+    .footer-1-text2 {
+        gap: 10px;
+    }
+    .all_products {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding: 15px;
+    }
+
+    .image_rec {
+        height: 240px;
+    }
+
+    .price_rec p {
+        font-size: 20px;
+    }
+
+    .price_rec h5 {
+        font-size: 17px;
+    }
+
+    .cart_rec p {
+        font-size: 20px;
+    }
+
+    .entrance {
+        padding: 20px 20px;
+        margin-top: 30px;
+    }
+
+    .entrance h4 {
+        font-size: 28px;
+    }
+
+    .entrance_inside {
+        gap: 20px;
+        margin-bottom: 50px;
+    }
+
+    .entrance_inside p {
+        font-size: 16px;
+    }
+
+    .but-aut {
+        margin-top: 30px;
+        height: 60px;
+        font-size: 18px;
+        border-radius: 14px;
+    }
 }
